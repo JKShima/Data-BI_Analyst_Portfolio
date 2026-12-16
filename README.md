@@ -8,6 +8,8 @@
 
 ## Integrations and workflow automation
 
+Every lead integration keeps the UTM parameters, so each lead can be traced back to the campaign that brought it in.
+
 | Platform | Flows |
 | --- | --- |
 | Make | Zoom and social media leads into Salesforce; Google Forms responses to the CRM, email marketing, Zoom or events |
