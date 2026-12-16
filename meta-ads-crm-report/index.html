@@ -30,6 +30,8 @@ h3{font-size:20px;font-weight:600;line-height:1.25;margin:0 0 6px}
 li p,.dec p{margin:0}
 .dec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}
 .dec p{color:var(--suave);max-width:62ch}
+section.uso{padding-top:0}
+.rol{margin:36px 0 0;max-width:75ch}
 footer{background:var(--hondo);color:var(--suave);padding:28px 0;font-size:15px}
 footer p{margin:0}
 @media(max-width:820px){header .w,.dec{grid-template-columns:minmax(0,1fr)}ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -39,7 +41,7 @@ footer p{margin:0}
 <body>
 <header><div class="w">
   <h1>From Meta Ads spend to enrolled student, in a single report</h1>
-  <p>A web report that matches the spend on each ad with the status of its leads in the CRM. An n8n workflow generates it from a spreadsheet.</p>
+  <p>A web report that matches the spend on each ad with the status of its leads in the CRM. An n8n workflow generates it from a spreadsheet. This example covers Meta Ads; I build the same report for Google Ads, LinkedIn Ads and TikTok Ads.</p>
 </div></header>
 <main>
 <div class="w" id="demo">
@@ -56,10 +58,18 @@ footer p{margin:0}
     <div><h3>Which ad explains the result?</h3><p>Separate tables cover programs, campaigns and ads. Any column can be sorted, and campaigns and ads can be searched.</p></div>
   </div>
 </div></section>
+<section class="uso"><div class="w">
+  <h2>One report for marketing and sales</h2>
+  <div class="dec">
+    <div><h3>Marketing team</h3><p>Sees which programs, campaigns and ads bring qualified leads, and at what cost, to decide where to adjust budget and creative.</p></div>
+    <div><h3>Sales team</h3><p>Sees how many leads are waiting for a first contact, how many show validated interest, and which campaigns bring leads that enroll.</p></div>
+  </div>
+  <p class="rol"><strong>My role:</strong> I build and maintain the reports, and use the results to help the marketing team optimize the campaigns they run.</p>
+</div></section>
 <section class="flujo"><div class="w">
   <h2>How it works</h2>
   <ol>
-    <li><h3>Spreadsheet</h3><p>Dataslayer pulls in the Meta Ads data. Each row is one ad on one day, with its CRM statuses.</p></li>
+    <li><h3>Spreadsheet</h3><p>Supermetrics and Dataslayer bring in the ad platform data. Each row is one ad on one day, with its CRM statuses.</p></li>
     <li><h3>n8n Code node</h3><p>JavaScript reads the rows, normalizes dates and numbers, and warns if a column is missing.</p></li>
     <li><h3>Complete HTML</h3><p>The node returns a page with its styles, data and logic built in.</p></li>
     <li><h3>Browser</h3><p>A webhook delivers the page. Filters, tables and charts recalculate there, with no further server calls.</p></li>

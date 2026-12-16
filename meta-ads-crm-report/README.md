@@ -6,6 +6,15 @@
 
 An interactive web report that matches the spend on each Meta ad with the status of its leads in the CRM. An n8n workflow generates it from a spreadsheet as a single HTML page.
 
+This example covers Meta Ads. I build the same report for Google Ads, LinkedIn Ads and TikTok Ads, using Supermetrics and Dataslayer as data connectors.
+
+## Who uses it
+
+- **Marketing** sees which programs, campaigns and ads bring qualified leads, and at what cost.
+- **Sales** sees how many leads are waiting for a first contact and which campaigns bring leads that enroll.
+
+My role is to build and maintain the reports, and to use the results to help the marketing team optimize the campaigns they run.
+
 **All data in this repository is fictional.** Programs, campaigns and figures are invented by `generate_data.py`.
 
 ## What it shows
@@ -17,7 +26,7 @@ An interactive web report that matches the spend on each Meta ad with the status
 
 ## How it works
 
-1. Dataslayer loads Meta Ads data into a Google Sheet, one row per ad per day, with CRM statuses.
+1. Supermetrics and Dataslayer load ad platform data into a Google Sheet, one row per ad per day, with CRM statuses.
 2. An n8n Code node (`n8n_report_en.js`) cleans the rows, stores repeated text once to keep the page small, and returns the HTML.
 3. A webhook serves the page. Filters, tables and Chart.js charts recalculate in the browser.
 

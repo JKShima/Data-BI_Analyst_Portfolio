@@ -4,7 +4,7 @@
 
 | Project | What it does | Built with | Links |
 | --- | --- | --- | --- |
-| Meta Ads and CRM report | Matches ad spend with CRM lead status, from first click to enrollment | n8n, JavaScript, Chart.js, Python | [Live demo](https://jkshima.github.io/Data-BI_Analyst_Portfolio/meta-ads-crm-report/) · [Code](meta-ads-crm-report/) |
+| Meta Ads and CRM report | Matches ad spend with CRM lead status, from first click to enrollment, for marketing and sales teams. Demo on Meta Ads; also built for Google, LinkedIn and TikTok Ads | Supermetrics, Dataslayer, n8n, JavaScript, Chart.js, Python | [Live demo](https://jkshima.github.io/Data-BI_Analyst_Portfolio/meta-ads-crm-report/) · [Code](meta-ads-crm-report/) |
 
 ## Integrations and workflow automation
 
