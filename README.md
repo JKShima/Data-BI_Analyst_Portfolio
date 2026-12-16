@@ -11,7 +11,7 @@
 | Platform | Flows |
 | --- | --- |
 | Make | Zoom and social media leads into Salesforce; Google Forms responses to the CRM, email marketing, Zoom or events |
-| n8n | On-demand web report from Google Sheets; lead integrations |
+| n8n | Landing page and web forms to the CRM and Zoom; on-demand web report from Google Sheets |
 | Kissflow | Event registration with QR check-in and CRM follow-up; request surveys with automatic approval |
 | Zapier | Zoom and form leads into the CRM |
 
