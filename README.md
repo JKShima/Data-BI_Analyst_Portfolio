@@ -6,4 +6,13 @@
 | --- | --- | --- | --- |
 | Meta Ads and CRM report | Matches ad spend with CRM lead status, from first click to enrollment | n8n, JavaScript, Chart.js, Python | [Live demo](https://jkshima.github.io/Data-BI_Analyst_Portfolio/meta-ads-crm-report/) · [Code](meta-ads-crm-report/) |
 
+## Integrations and workflow automation
+
+| Platform | Flows |
+| --- | --- |
+| Make | Zoom and social media leads into Salesforce; Google Forms responses to the CRM, email marketing, Zoom or events |
+| n8n | On-demand web report from Google Sheets; lead integrations |
+| Kissflow | Event registration with QR check-in and CRM follow-up; request surveys with automatic approval |
+| Zapier | Zoom and form leads into the CRM |
+
 All project data is fictional.
