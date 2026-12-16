@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta Ads and CRM report</title>
+<meta name="description" content="Portfolio page about an interactive report that matches Meta Ads campaigns with CRM results, generated with n8n and JavaScript. Includes a demo with fictional data that can be filtered and sorted, and explains how it is built.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap">
+<style>
+:root{color-scheme:dark;--mar:#0a2540;--hondo:#071b30;--cielo:#8fd3ff;--rosa:#ff5c8a;--blanco:#fff;--suave:#c4d6e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--mar);color:var(--blanco);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:44px 0 28px}
+header .w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px 48px;align-items:end}
+h1{font-size:clamp(34px,5vw,52px);font-weight:300;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+header p{margin:0;color:var(--suave);max-width:60ch}
+.barra{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;margin-bottom:10px;font-size:15px;color:var(--suave)}
+button{font:600 15px/1 inherit;font-family:inherit;min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--rosa);color:#2a0512;cursor:pointer}
+:focus-visible{outline:3px solid var(--cielo);outline-offset:3px}
+iframe{display:block;width:100%;height:min(820px,82vh);border:0;border-radius:8px;background:#fff}
+.lleno{position:fixed;inset:0;z-index:9;background:var(--mar);padding:8px;display:flex;flex-direction:column;max-width:none}
+.lleno iframe{flex:1;height:auto}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:300;line-height:1.1;margin:0 0 28px;text-wrap:balance}
+section{padding:64px 0}
+.flujo{background:var(--cielo);color:var(--mar)}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+li{border-top:3px solid var(--mar);padding-top:14px}
+h3{font-size:20px;font-weight:600;line-height:1.25;margin:0 0 6px}
+li p,.dec p{margin:0}
+.dec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}
+.dec p{color:var(--suave);max-width:62ch}
+footer{background:var(--hondo);color:var(--suave);padding:28px 0;font-size:15px}
+footer p{margin:0}
+@media(max-width:820px){header .w,.dec{grid-template-columns:minmax(0,1fr)}ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){ol{grid-template-columns:minmax(0,1fr)}section{padding:44px 0}header{padding-top:28px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>From Meta Ads spend to enrolled student, in a single report</h1>
+  <p>A web report that matches the spend on each ad with the status of its leads in the CRM. An n8n workflow generates it from a spreadsheet.</p>
+</div></header>
+<main>
+<div class="w" id="demo">
+  <div class="barra"><span>Interactive demo with fictional data. Filter by program or date, or sort the tables.</span>
+  <button id="ampliar" type="button" aria-pressed="false">Expand report</button></div>
+  <iframe id="marco" src="report.html" title="Meta Ads performance report with fictional data"></iframe>
+</div>
+<section><div class="w">
+  <h2>Questions it answers</h2>
+  <div class="dec">
+    <div><h3>How many paid leads reach the CRM?</h3><p>It compares leads from ads with those recorded in the CRM, by program and by campaign, and shows how many were lost along the way.</p></div>
+    <div><h3>Which campaigns bring useful leads?</h3><p>Beyond cost per lead, it calculates the share of qualified leads and the cost per enrollment.</p></div>
+    <div><h3>Where should budget move?</h3><p>It ranks programs by cost per lead, flags those above the average and plots spend against leads for every campaign.</p></div>
+    <div><h3>Which ad explains the result?</h3><p>Separate tables cover programs, campaigns and ads. Any column can be sorted, and campaigns and ads can be searched.</p></div>
+  </div>
+</div></section>
+<section class="flujo"><div class="w">
+  <h2>How it works</h2>
+  <ol>
+    <li><h3>Spreadsheet</h3><p>Dataslayer pulls in the Meta Ads data. Each row is one ad on one day, with its CRM statuses.</p></li>
+    <li><h3>n8n Code node</h3><p>JavaScript reads the rows, normalizes dates and numbers, and warns if a column is missing.</p></li>
+    <li><h3>Complete HTML</h3><p>The node returns a page with its styles, data and logic built in.</p></li>
+    <li><h3>Browser</h3><p>A webhook delivers the page. Filters, tables and charts recalculate there, with no further server calls.</p></li>
+  </ol>
+</div></section>
+<section><div class="w">
+  <h2>Technical decisions</h2>
+  <div class="dec">
+    <div><h3>Compact data</h3><p>Repeated text is stored once and each row becomes a list of numbers. In this demo, 14,196 rows that take up 14.4 MB as JSON fit in a 0.9 MB report.</p></div>
+    <div><h3>Correct averages</h3><p>CTR, CPC, CPM and costs are calculated from the totals under the active filter. Averaging daily values would give misleading figures.</p></div>
+    <div><h3>No double-counted leads</h3><p>“No answer” is already part of “Not interested”, so it appears as a detail and is not added to the CRM total.</p></div>
+    <div><h3>Tolerant of the sheet</h3><p>It recognizes headers even if accents or capitals change, and accepts several date and decimal formats.</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="w"><p>The programs, campaigns and figures in the demo are invented. Built with n8n, JavaScript and Chart.js.</p></div></footer>
+<script>{
+const b=document.getElementById('ampliar'),d=document.getElementById('demo');
+const poner=x=>{d.classList.toggle('lleno',x);d.classList.toggle('w',!x);document.body.style.overflow=x?'hidden':'';b.textContent=x?'Close expanded view':'Expand report';b.setAttribute('aria-pressed',x)};
+b.addEventListener('click',()=>poner(!d.classList.contains('lleno')));
+addEventListener('keydown',e=>{if(e.key==='Escape')poner(false)});
+}</script>
+</body>
+</html>
