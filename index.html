@@ -31,8 +31,16 @@ a{color:#8fd3ff;font-weight:600}
 a.main{background:#ff5c8a;color:#2a0512;text-decoration:none;padding:10px 18px;border-radius:6px}
 :focus-visible{outline:3px solid #8fd3ff;outline-offset:3px}
 footer{background:#071b30;padding:28px 0;font-size:15px}
+#decisions{background:#8fd3ff;color:#0a2540;padding:64px 0}
+#decisions p{color:#0a2540}
+#decisions .lead{margin-bottom:32px}
+.find{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr);gap:16px 40px;border-top:2px solid #0a2540;padding:22px 0 30px}
+.find:last-child{padding-bottom:0}
+.find h3{font-size:21px;margin-bottom:8px}
+.find h4{font-size:17px;line-height:26px;margin-bottom:8px}
+.key strong{display:block;font-size:32px;font-weight:600;line-height:1.1;letter-spacing:-.01em;margin-bottom:4px}
 #projects{padding:0 0 64px}
-#projects h2{border-top:1px solid #8fd3ff;padding-top:48px;margin-bottom:32px}
+#projects h2{padding-top:64px;margin-bottom:32px}
 #projects ol{margin-top:12px;color:#8fd3ff}
 #projects p+p{margin-top:12px}
 .wip{display:inline-block;vertical-align:middle;margin-left:6px;padding:3px 10px;border-radius:6px;background:#8fd3ff;color:#0a2540;font-size:14px}
@@ -51,14 +59,14 @@ ol{list-style:none;display:flex;flex-wrap:wrap;gap:8px 0;margin:0 0 12px;padding
 li{display:flex;align-items:center;font-size:15px;font-weight:600}
 li:not(:last-child)::after{content:"\2192";margin:0 10px}
 li{white-space:nowrap}
-@media(max-width:820px){.pair{grid-template-columns:minmax(0,1fr)}.plat{grid-template-columns:minmax(0,1fr)}article{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.pair,.find{grid-template-columns:minmax(0,1fr)}.plat{grid-template-columns:minmax(0,1fr)}article{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <header><div class="w"><h1>Data &amp; BI Analyst Portfolio</h1></div></header>
 <main class="w" id="reports">
   <h2>Reports</h2>
-  <p class="lead">Two of the reports I have worked on.</p>
+  <p class="lead">Two reports that join advertising, CRM and enrollment data, followed by five that shaped decisions.</p>
   <article>
     <a href="meta-ads-crm-report/"><img src="meta-ads-crm-report/preview.png" width="1280" height="800" alt="Meta Ads report showing spend, ad leads, CRM leads and cost per lead"></a>
     <div>
@@ -86,6 +94,65 @@ li{white-space:nowrap}
     </dl>
   </div>
 </main>
+<section id="decisions"><div class="w">
+  <h2>Reports that shaped decisions</h2>
+  <p class="lead">What each report showed, and what the teams did with it.</p>
+  <div class="find">
+    <p class="key"><strong>8 to 10 months</strong> average time to decide</p>
+    <div>
+      <h3>Lead life cycle</h3>
+      <p>Combined historical data to check whether people who applied had been contacted in earlier campaigns. On average they took 8 to 10 months to decide, which is longer than one campaign cycle.</p>
+    </div>
+    <div>
+      <h4>What changed</h4>
+      <p>Past leads became a priority alongside new ones, and so did better lead traceability and consistent UTMs.</p>
+    </div>
+  </div>
+  <div class="find">
+    <p class="key"><strong>Shared audiences</strong> between similar programs</p>
+    <div>
+      <h3>Competition between programs</h3>
+      <p>Some leads ask about one program and choose another. This report showed which programs attract similar people and how they compete with each other.</p>
+    </div>
+    <div>
+      <h4>What changed</h4>
+      <p>Programs found clearer ways to stand out. Marketing reused audiences across similar programs, and sales assigned the same team members to them.</p>
+    </div>
+  </div>
+  <div class="find">
+    <p class="key"><strong>Price</strong> main reason for losing leads</p>
+    <div>
+      <h3>Reasons for losing leads</h3>
+      <p>Brought together the reasons leads were lost across all programs, to understand why people stopped applying.</p>
+    </div>
+    <div>
+      <h4>What changed</h4>
+      <p>Each program could be promoted in a way that answered its own objections. To support the price, messages highlighted international professors, agreements with other countries and the university's prestige.</p>
+    </div>
+  </div>
+  <div class="find">
+    <p class="key"><strong>Under 3 hours</strong> response time of the best-quality leads</p>
+    <div>
+      <h3>Lead response times</h3>
+      <p>Measured how long leads waited to be contacted, and by which sales team member. The best-quality leads were those contacted in less than 3 hours.</p>
+    </div>
+    <div>
+      <h4>What changed</h4>
+      <p>Gave the sales team a clear reference for organizing follow-up.</p>
+    </div>
+  </div>
+  <div class="find">
+    <p class="key"><strong>Over 10%</strong> of event participants applied</p>
+    <div>
+      <h3>Webinars and events</h3>
+      <p>Analyzed whether people who came from webinars and events were more interested in the programs. More than 10% of participants went on to apply.</p>
+    </div>
+    <div>
+      <h4>What changed</h4>
+      <p>Justified keeping the events and promoting them more on social media.</p>
+    </div>
+  </div>
+</div></section>
 <section id="projects"><div class="w">
   <h2>AI projects</h2>
   <div class="pair">

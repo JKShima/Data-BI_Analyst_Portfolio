@@ -10,6 +10,16 @@
 
 - **Campaign to enrollment report:** a Power BI report that joins several sources in one semantic model, following the path from a marketing campaign to a lead, an application and an enrolled student. Sources include Salesforce, lead origin and UTM values, admissions and enrollment records, Google Analytics 4 and targets. It also covers Alumnos Libres: students who take individual courses from a master's program instead of the full degree.
 
+## Reports that shaped decisions
+
+| Report | Key finding | What changed |
+| --- | --- | --- |
+| Lead life cycle | 8 to 10 months average time to decide | Past leads became a priority alongside new ones, and so did better lead traceability and consistent UTMs. |
+| Competition between programs | Shared audiences between similar programs | Programs found clearer ways to stand out. Marketing reused audiences across similar programs, and sales assigned the same team members to them. |
+| Reasons for losing leads | Price main reason for losing leads | Each program could be promoted in a way that answered its own objections. To support the price, messages highlighted international professors, agreements with other countries and the university's prestige. |
+| Lead response times | Under 3 hours response time of the best-quality leads | Gave the sales team a clear reference for organizing follow-up. |
+| Webinars and events | Over 10% of event participants applied | Justified keeping the events and promoting them more on social media. |
+
 ## AI projects
 
 - **[Program research and buyer personas](ai-program-plans/):** Business Intelligence, Marketing, Communications and Sales worked together on more than 80 university programs. Each has a NotebookLM notebook connected to its own Gemini Gem, producing specific buyer personas, audiences and strategies that the teams review and decide on.
