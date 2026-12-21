@@ -17,6 +17,10 @@ Every lead integration keeps the UTM parameters, so each lead can be traced back
 | Kissflow | Event registration with QR check-in and CRM follow-up; request surveys with automatic approval |
 | Zapier | Zoom and form leads into the CRM |
 
-All integrations are fully tested and quality assured, with regular backups and error handling from the moment a lead registers until it is created in the CRM and the sales team can contact them.
+Quality and reliability:
+
+- **Backup first:** every integration saves the lead to Google Sheets before sending it anywhere else, so no lead is lost if a later step fails.
+- **Error handling:** every important step has an error handler that logs the lead's full information and the error message to a Google Sheet, to be fixed and completed later.
+- **Testing:** every integration is tested with test leads, duplicate records and missing fields.
 
 All project data is fictional.

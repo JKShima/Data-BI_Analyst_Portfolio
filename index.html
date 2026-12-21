@@ -116,16 +116,16 @@ li{white-space:nowrap}
       <div>
         <div class="flow">
           <h4>Error handling from registration to sales</h4>
-          <ol><li>Lead registers</li><li>Integration runs</li><li>Lead created in the CRM</li><li>Sales makes contact</li></ol>
-          <p>Error handling covers the whole path, from the moment a lead registers until it is created in the CRM and the sales team can contact them.</p>
+          <ol><li>Lead registers</li><li>Saved to Google Sheets</li><li>Integration runs</li><li>Lead created in the CRM</li><li>Sales makes contact</li></ol>
+          <p>Every important step has its own error handler, from the moment a lead registers until it is created in the CRM and the sales team can contact them. If a step fails, the lead's full information and the error message go to a Google Sheet, so the case can be fixed and completed later.</p>
         </div>
         <div class="flow">
           <h4>Testing and quality assurance</h4>
-          <p>Every integration is fully tested and quality assured.</p>
+          <p>Every integration is tested with test leads, duplicate records and missing fields.</p>
         </div>
         <div class="flow">
-          <h4>Regular backups</h4>
-          <p>Integrations are backed up regularly, so a working version can be restored if something goes wrong.</p>
+          <h4>Backup before anything else</h4>
+          <p>Every integration saves the lead to Google Sheets before sending it anywhere else, so no lead is lost if a later step fails.</p>
         </div>
       </div>
     </div>
