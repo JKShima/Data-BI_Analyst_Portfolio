@@ -8,7 +8,7 @@
 
 ## AI projects
 
-- **Program research and buyer personas:** NotebookLM notebooks for more than 80 university programs, with sources on competing programs, connected to Gemini Gems to build specific program profiles, buyer personas, audiences and marketing strategies.
+- **[Program research and buyer personas](ai-program-plans/):** Business Intelligence, Marketing, Communications and Sales worked together on more than 80 university programs. Each has a NotebookLM notebook connected to its own Gemini Gem, producing specific buyer personas, audiences and strategies that the teams review and decide on.
 - **AI chatbot for prospective students (in progress):** an n8n webhook receives each question and sends it by HTTP request to a LibreChat agent, which answers using a PostgreSQL database of program information. Chat history is saved in PostgreSQL with an ID. It is designed to create a CRM lead when someone is interested.
 
 ## Integrations and workflow automation

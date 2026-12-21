@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-assisted marketing plans for 80+ programs</title>
+<meta name="description" content="How Business Intelligence, Marketing, Communications and Sales used NotebookLM and Gemini Gems to create a specific marketing plan for each university program.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0a2540;color:#fff;font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:#8fd3ff;font-weight:600}
+:focus-visible{outline:3px solid #ff5c8a;outline-offset:3px}
+header{padding:28px 0 52px}
+header .top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px 48px;align-items:end;margin-top:36px}
+h1{font-size:clamp(34px,5vw,52px);font-weight:300;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:300;line-height:1.1;margin:0 0 12px;text-wrap:balance}
+h3{font-size:21px;font-weight:600;line-height:1.25;margin:0 0 8px}
+p{margin:0}
+.soft,header p{color:#c4d6e6}
+.intro{max-width:70ch;margin-bottom:32px}
+section{padding:60px 0}
+.light{background:#8fd3ff;color:#0a2540}
+.teams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.teams div{background:#0a2540;color:#fff;border-radius:8px;padding:22px}
+.teams p{color:#c4d6e6;font-size:16px}
+.teams .me{background:#ff5c8a;color:#2a0512}
+.teams .me p{color:#2a0512}
+.result{margin-top:20px;border:2px solid #0a2540;border-radius:8px;padding:20px 22px;font-size:20px;line-height:1.4}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px}
+.steps li{border-top:2px solid #8fd3ff;padding-top:14px}
+.steps .who{color:#8fd3ff;font-size:15px;font-weight:600;margin-top:8px}
+.two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:32px 56px}
+blockquote{margin:0;background:#071b30;border-radius:8px;padding:24px 26px}
+blockquote p+p{margin-top:12px}
+.plan{background:#fff;color:#0a2540;border-radius:8px;padding:clamp(20px,4vw,40px)}
+.note{display:inline-block;background:#ff5c8a;color:#2a0512;font-weight:600;font-size:15px;border-radius:6px;padding:4px 12px;margin-bottom:14px}
+.plan .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:24px}
+.plan ul{margin:0;padding-left:20px}
+.plan li+li{margin-top:4px}
+.review{border-top:2px solid #0a2540;margin-top:32px;padding-top:24px}
+dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 28px}
+dt{font-weight:600}dd{margin:0}
+footer{background:#071b30;padding:28px 0;font-size:15px;color:#c4d6e6}
+@media(max-width:900px){.teams{grid-template-columns:repeat(2,minmax(0,1fr))}ol.steps{grid-template-columns:repeat(2,minmax(0,1fr))}header .top,.two,.plan .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.teams,ol.steps,dl{grid-template-columns:minmax(0,1fr)}dd{margin-bottom:8px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a href="../">Back to portfolio</a>
+  <div class="top">
+    <h1>Four teams, one marketing plan for each of 80+ programs</h1>
+    <p>We used NotebookLM and Google Gemini Gems to replace generic plans with specific ones. AI prepared the drafts. The teams supplied the knowledge, reviewed the content and made the decisions.</p>
+  </div>
+</div></header>
+<main>
+<section class="light"><div class="w">
+  <h2>Collaboration made it work</h2>
+  <p class="intro">No single area had everything a good plan needs. Each team brought the part it knew best, and clear communication kept the information accurate and up to date.</p>
+  <div class="teams">
+    <div class="me"><h3>Business Intelligence (my area)</h3><p>Handled the data, created the notebooks and wrote the prompts.</p></div>
+    <div><h3>Communications</h3><p>Provided the most current information about each program.</p></div>
+    <div><h3>Sales</h3><p>Shared what they knew about current leads and competing programs.</p></div>
+    <div><h3>Marketing</h3><p>Verified the plans and content, and gave feedback to improve them.</p></div>
+  </div>
+  <p class="result">Together: a program profile, buyer personas, audiences and a marketing strategy based on real information about each program.</p>
+</div></section>
+<section><div class="w">
+  <h2>How we worked</h2>
+  <p class="intro soft">Business Intelligence and Marketing divided the programs between them, so 80+ plans were manageable.</p>
+  <ol class="steps">
+    <li><h3>Gather the knowledge</h3><p class="soft">Current program details, lead insights and competitor information in one place.</p><p class="who">Communications, Sales</p></li>
+    <li><h3>Build a notebook</h3><p class="soft">Each program gets a NotebookLM notebook with its own information and sources on competing programs.</p><p class="who">Business Intelligence</p></li>
+    <li><h3>Connect a Gem</h3><p class="soft">Each program has its own Gemini Gem, connected to its notebook and ready for the team to use.</p><p class="who">Business Intelligence, Marketing</p></li>
+    <li><h3>Generate the draft</h3><p class="soft">Prompts turn the sources into a profile, buyer personas, audiences and a strategy.</p><p class="who">Business Intelligence, Marketing</p></li>
+    <li><h3>Review and give feedback</h3><p class="soft">People check the content against what they know, and the draft is improved.</p><p class="who">Marketing, Sales</p></li>
+    <li><h3>Decide</h3><p class="soft">The teams make the final changes and decisions. AI does not have the last word.</p><p class="who">Marketing, Sales</p></li>
+  </ol>
+</div></section>
+<section style="padding-top:0"><div class="w two">
+  <div>
+    <h2>What a Gem adds</h2>
+    <p class="soft">A Gem is a version of Gemini with saved instructions and its own reference material. The notebook supplies the facts about one program. The Gem applies the same rules and format every time, so the plans are specific but still easy to compare.</p>
+  </div>
+  <blockquote>
+    <h3>Example instructions, simplified</h3>
+    <p><strong>Role:</strong> You are a marketing strategist for graduate programs.</p>
+    <p><strong>Task:</strong> Create a marketing plan for the program in the connected notebook.</p>
+    <p><strong>Rules:</strong> Use only the notebook for facts. If something is missing, write “not found”. Avoid phrases that could describe any program. Support each recommendation with a program feature or a gap in the competition.</p>
+    <p><strong>Output:</strong> Program profile, competitor comparison, buyer personas, audiences, key messages and strategy.</p>
+  </blockquote>
+</div></section>
+<section style="padding-top:0"><div class="w">
+  <div class="plan">
+    <p class="note">Fictional example</p>
+    <h2>Sample plan: Master's in Applied Data Science</h2>
+    <p>This program, its competitors and the team comments are invented to show the format. Real plans are not published.</p>
+    <div class="grid">
+      <div><h3>Program profile</h3><p>An evening program for working professionals. Students solve a problem from their own workplace as their final project.</p></div>
+      <div><h3>Gap in the competition</h3><p>Two similar programs focus on theory and need full-time attendance. Neither lets students work on a project from their job.</p></div>
+      <div><h3>Buyer persona</h3><p>Operations analyst, 31. Builds reports in Excel and wants to lead data projects. Worried about keeping up with classes while working full time.</p></div>
+      <div><h3>Audiences</h3><ul><li><strong>LinkedIn:</strong> analysts and engineers with 3 to 8 years of experience</li><li><strong>Google:</strong> searches for part-time data science degrees</li><li><strong>Meta:</strong> people similar to past event attendees</li></ul></div>
+      <div><h3>Key message</h3><p>“Solve a real problem at your company while you earn your degree.”</p></div>
+      <div><h3>Strategy</h3><ul><li>Lead with final project stories</li><li>Offer an evening online session with a professor</li><li>Answer the workload question early</li></ul></div>
+    </div>
+    <div class="review">
+      <h3>How each team improves the draft</h3>
+      <dl>
+        <dt>Communications</dt><dd>The schedule changed this term. Use the new class times.</dd>
+        <dt>Sales</dt><dd>Leads ask about workload more than price. Move that answer higher.</dd>
+        <dt>Marketing</dt><dd>The key message works. Test it against one about career growth.</dd>
+        <dt>Business Intelligence</dt><dd>Notebook updated and plan generated again with the changes.</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="w"><p>Built with NotebookLM and Google Gemini Gems. The sample plan is fictional.</p></div></footer>
+</body>
+</html>
