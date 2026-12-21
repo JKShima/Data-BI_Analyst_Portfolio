@@ -6,6 +6,11 @@
 | --- | --- | --- | --- |
 | Meta Ads and CRM report | Matches ad spend with CRM lead status, from first click to enrollment, for marketing and sales teams. Demo on Meta Ads; also built for Google, LinkedIn and TikTok Ads | Supermetrics, Dataslayer, n8n, JavaScript, Chart.js, Python | [Live demo](https://jkshima.github.io/Data-BI_Analyst_Portfolio/meta-ads-crm-report/) · [Code](meta-ads-crm-report/) |
 
+## AI projects
+
+- **Program research and buyer personas:** NotebookLM notebooks for more than 80 university programs, with sources on competing programs, connected to Gemini Gems to build specific program profiles, buyer personas, audiences and marketing strategies.
+- **AI chatbot for prospective students:** a LibreChat agent connected to a PostgreSQL database of program information, working with n8n to give personalized answers and create a CRM lead when someone is interested.
+
 ## Integrations and workflow automation
 
 Every lead integration keeps the UTM parameters, so each lead can be traced back to the campaign that brought it in.
@@ -23,4 +28,4 @@ Quality and reliability:
 - **Error handling:** every important step has an error handler that logs the lead's full information and the error message to a Google Sheet, to be fixed and completed later.
 - **Testing:** every integration is tested with test leads, duplicate records and missing fields.
 
-All project data is fictional.
+The Meta Ads and CRM report demo uses fictional data.
