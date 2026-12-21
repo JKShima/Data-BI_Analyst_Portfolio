@@ -17,4 +17,6 @@ Every lead integration keeps the UTM parameters, so each lead can be traced back
 | Kissflow | Event registration with QR check-in and CRM follow-up; request surveys with automatic approval |
 | Zapier | Zoom and form leads into the CRM |
 
+All integrations are fully tested and quality assured, with regular backups and error handling from the moment a lead registers until it is created in the CRM and the sales team can contact them.
+
 All project data is fictional.
