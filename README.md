@@ -6,6 +6,10 @@
 | --- | --- | --- | --- |
 | Meta Ads and CRM report | Matches ad spend with CRM lead status, from first click to enrollment, for marketing and sales teams. Demo on Meta Ads; also built for Google, LinkedIn and TikTok Ads | Supermetrics, Dataslayer, n8n, JavaScript, Chart.js, Python | [Live demo](https://jkshima.github.io/Data-BI_Analyst_Portfolio/meta-ads-crm-report/) · [Code](meta-ads-crm-report/) |
 
+## Reports without a public demo
+
+- **Campaign to enrollment report:** a Power BI report that joins several sources in one semantic model, following the path from a marketing campaign to a lead, an application and an enrolled student. Sources include Salesforce, lead origin and UTM values, admissions and enrollment records, Google Analytics 4 and targets. It also covers Alumnos Libres: students who take individual courses from a master's program instead of the full degree.
+
 ## AI projects
 
 - **[Program research and buyer personas](ai-program-plans/):** Business Intelligence, Marketing, Communications and Sales worked together on more than 80 university programs. Each has a NotebookLM notebook connected to its own Gemini Gem, producing specific buyer personas, audiences and strategies that the teams review and decide on.

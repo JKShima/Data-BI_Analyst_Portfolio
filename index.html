@@ -11,6 +11,15 @@
 body{margin:0;background:#0a2540;color:#fff;font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif}
 .w{max-width:1240px;margin:0 auto;padding:0 20px}
 header{padding:56px 0 40px}
+#reports .lead{margin-bottom:28px}
+#reports article h3{font-size:30px;margin-bottom:12px}
+.rep{padding-bottom:64px}
+.rep h3{font-size:30px;margin-bottom:12px}
+.rep p+p{margin-top:12px}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+dt,dd{margin:0;padding:10px 0;border-top:1px solid #2f5377}
+dt{font-weight:600;color:#8fd3ff;padding-right:20px}
+dd{color:#c4d6e6}
 h1{font-size:clamp(34px,5vw,52px);font-weight:300;line-height:1.05;letter-spacing:-.02em;margin:0}
 p{margin:0;color:#c4d6e6}
 article{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px 48px;align-items:center;padding-bottom:64px}
@@ -47,17 +56,35 @@ li{white-space:nowrap}
 </head>
 <body>
 <header><div class="w"><h1>Data &amp; BI Analyst Portfolio</h1></div></header>
-<main class="w">
+<main class="w" id="reports">
+  <h2>Reports</h2>
+  <p class="lead">Two of the reports I have worked on.</p>
   <article>
     <a href="meta-ads-crm-report/"><img src="meta-ads-crm-report/preview.png" width="1280" height="800" alt="Meta Ads report showing spend, ad leads, CRM leads and cost per lead"></a>
     <div>
-      <h2>Meta Ads and CRM report</h2>
+      <h3>Meta Ads and CRM report</h3>
       <p>An interactive report that matches the spend on each ad with the status of its leads in the CRM, down to cost per enrollment. It helps marketing decide where to spend and sales see which leads need follow-up.</p>
       <p class="tools">This demo covers Meta Ads. I build the same report for Google Ads, LinkedIn Ads and TikTok Ads.</p>
       <p class="tools">Supermetrics, Dataslayer, n8n, JavaScript, Chart.js, Python</p>
       <nav><a class="main" href="meta-ads-crm-report/">Open the project</a><a href="https://github.com/JKShima/Data-BI_Analyst_Portfolio/tree/main/meta-ads-crm-report">View the code</a></nav>
     </div>
   </article>
+  <div class="pair rep">
+    <div>
+      <h3>Campaign to enrollment report</h3>
+      <p>A Power BI report that joins several sources in one semantic model, to follow the path from a marketing campaign to a lead, an application and an enrolled student.</p>
+      <p>It covers full graduate programs and <em>Alumnos Libres</em>: students who take individual courses from a master's program instead of the full degree.</p>
+      <p class="tools">Power BI, Microsoft Fabric, Salesforce, Google Analytics 4</p>
+    </div>
+    <dl>
+      <dt>Salesforce CRM</dt><dd>Campaigns, leads and their stages, sales follow-up tasks and opportunities</dd>
+      <dt>Lead sources</dt><dd>Origin and UTM values, to see where each lead came from</dd>
+      <dt>Admissions and enrollment</dt><dd>Applicants, enrolled students and requests to return</dd>
+      <dt>Alumnos Libres</dt><dd>Registrations for individual courses, with history by term</dd>
+      <dt>Google Analytics 4</dt><dd>Website users, session duration, devices and countries</dd>
+      <dt>Targets</dt><dd>Goals for leads, applicants and enrolled students</dd>
+    </dl>
+  </div>
 </main>
 <section id="projects"><div class="w">
   <h2>AI projects</h2>
