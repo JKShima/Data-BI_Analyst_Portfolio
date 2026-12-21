@@ -26,6 +26,7 @@ footer{background:#071b30;padding:28px 0;font-size:15px}
 #projects h2{border-top:1px solid #8fd3ff;padding-top:48px;margin-bottom:32px}
 #projects ol{margin-top:12px;color:#8fd3ff}
 #projects p+p{margin-top:12px}
+.wip{display:inline-block;vertical-align:middle;margin-left:6px;padding:3px 10px;border-radius:6px;background:#8fd3ff;color:#0a2540;font-size:14px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px}
 #integrations{background:#8fd3ff;color:#0a2540;padding:64px 0}
 #integrations p{color:#0a2540;max-width:66ch}
@@ -69,10 +70,11 @@ li{white-space:nowrap}
       <p class="tools">NotebookLM, Google Gemini Gems</p>
     </div>
     <div>
-      <h3>AI chatbot for prospective students</h3>
-      <ol><li>Question</li><li>AI agent</li><li>Program database</li><li>Personalized answer</li><li>Lead in the CRM</li></ol>
-      <p>A specialized LibreChat agent connects to a PostgreSQL database with the university's program information. Together with n8n, it powers a chatbot that gives more personalized, human answers.</p>
-      <p>When someone wants more information or shows interest in a program, the chatbot creates a lead in the CRM so the sales team can contact them.</p>
+      <h3>AI chatbot for prospective students <span class="wip">In progress</span></h3>
+      <ol><li>n8n webhook</li><li>HTTP request</li><li>LibreChat agent</li><li>Answer</li></ol>
+      <p>An n8n webhook receives each question and sends it by HTTP request to a specialized LibreChat agent. The agent uses a PostgreSQL database of the university's program information to return a more personalized, human answer.</p>
+      <p>The chat history is saved in PostgreSQL with an ID, to keep track of each conversation.</p>
+      <p>The chatbot is designed to create a lead in the CRM when someone wants more information or shows interest in a program, so the sales team can contact them.</p>
       <p class="tools">LibreChat, PostgreSQL, n8n, CRM</p>
     </div>
   </div>
